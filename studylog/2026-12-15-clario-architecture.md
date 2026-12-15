@@ -5,13 +5,12 @@
 ## 구성
 
 ```mermaid
-flowchart LR
-  W[웹 화면] -->|HTTP 요청| A[API 서버]
-  A -->|JSON 응답| W
-  A -->|원본 파일| S[(파일 저장소)]
-  A -->|데이터, 작업 등록| D[(PostgreSQL)]
-  K[worker] -->|작업 가져오기, 결과 저장| D
-  K -->|원본 읽기| S
+flowchart TB
+  W["웹 화면 (React)"] <-->|"요청 / JSON 응답"| A["API 서버 (Fastify)"]
+  A -->|"파일 저장"| S[("파일 저장소")]
+  A <-->|"데이터, 작업 등록"| D[("PostgreSQL")]
+  S -->|"파일 읽기"| K["worker (AGENT, RUN)"]
+  D <-->|"작업 가져오기, 결과 저장"| K
 ```
 
 | 구성 요소 | 기술 | 하는 일 |
