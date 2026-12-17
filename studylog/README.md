@@ -10,7 +10,7 @@ Clario를 예로 웹 풀스택을 공부한 기록.
 flowchart TB
   subgraph G1["기초: 요청 하나를 따라간다"]
     direction LR
-    S1["1. 전체 구조 ✅"] --> S2["2. HTTP와 API"] --> S3["3. DB"]
+    S1["1. 전체 구조 ✅"] --> S2["2. HTTP와 API ✅"] --> S3["3. DB"]
   end
   subgraph G2["심화: 왜 이렇게 만들었나"]
     direction LR
@@ -26,8 +26,8 @@ flowchart TB
 | 단계 | 주제 | 상태 | 정리 |
 |---|---|---|---|
 | 1 | 전체 구조 | ✅ 완료 | [2026-12-15](2026-12-15-clario-architecture.md) |
-| 2 | HTTP와 API | 🚧 진행 중 | [2026-12-16](2026-12-16-http-and-devtools.md) |
-| 3 | DB | 예정 | |
+| 2 | HTTP와 API | ✅ 완료 | [2026-12-16](2026-12-16-http-and-devtools.md), [2026-12-17](2026-12-17-status-codes-and-api.md) |
+| 3 | DB | ⏭️ 다음 | |
 | 4 | 로그인과 권한 | 예정 | |
 | 5 | 비동기 작업 | 예정 | |
 | 6 | Clario 핵심 흐름 | 예정 | |
@@ -48,8 +48,8 @@ flowchart TB
 
 - **배울 것**: 요청과 응답의 모양, GET·POST·DELETE, 상태 코드, JSON
 - **해 보기**: 문서를 올리면서 브라우저 Network 탭에서 요청과 응답을 찾는다
-- [ ] 400, 401, 403, 404, 500은 어떻게 다른가?
-- [ ] 업로드가 실패하면 Network 탭에서 무엇을 보나?
+- [x] 400, 401, 403, 404, 500은 어떻게 다른가?
+- [x] 업로드가 실패하면 Network 탭에서 무엇을 보나?
 
 ### 3. DB
 
